@@ -1,19 +1,273 @@
 <!doctype html>
 <html lang="et">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0;url=https://hwknqzomyqfxsgfehyan.supabase.co/functions/v1/priv-driv-site?admin=1">
-<title>PRIV.DRIV. | Administraatori sisselogimine</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#090a0d;color:#f4f1e9;font:16px system-ui}a{color:#f0d99c}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090a0d">
+<title>PRIV.DRIV. | Privaatne sõiduteenus</title>
+<style>
+:root{color-scheme:dark;--bg:#090a0d;--panel:#13151a;--panel2:#1a1d23;--gold:#d8b66b;--gold2:#f0d99c;--text:#f4f1e9;--muted:#a9a69e;--line:#303139;--red:#e78b81;--green:#9dc9a7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#252016 0,#0d0e12 45%,#090a0d 80%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{width:min(100%,960px);margin:auto;padding:20px 16px 100px}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border:1px solid #8e7541;border-radius:13px;display:grid;place-items:center;color:var(--gold);font-weight:900;letter-spacing:-2px;background:linear-gradient(145deg,#252016,#111216)}.brand strong{letter-spacing:.16em;font-size:15px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.08em}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero{padding:30px 0 34px;max-width:680px}.hero h1{font-size:clamp(34px,8vw,60px);line-height:1.04;letter-spacing:-.05em;margin:12px 0 18px}.hero h1 span{color:var(--gold)}.hero p{color:#c3c0b7;max-width:530px;font-size:16px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{border:1px solid #76613a;background:linear-gradient(135deg,#d9b96f,#a88643);color:#17130a;border-radius:12px;padding:12px 17px;font-weight:800}.btn.secondary{background:#17191e;color:var(--text);border-color:#3a3c43}.btn.ghost{background:transparent;color:var(--gold);border-color:#50442c}.btn.small{padding:8px 11px;font-size:12px;border-radius:9px}.btn:disabled{opacity:.5;cursor:not-allowed}.panel{background:linear-gradient(160deg,rgba(26,28,34,.97),rgba(17,19,24,.97));border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 12px 35px #0004}.auth-grid{display:grid;grid-template-columns:1fr;gap:14px;max-width:520px}.field{display:grid;gap:6px;margin:12px 0}.field label{color:#d7d2c7;font-size:12px;font-weight:700}.field input,.field select,.field textarea{width:100%;background:#0d0f13;border:1px solid #383a42;border-radius:10px;color:var(--text);padding:12px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field textarea{min-height:76px;resize:vertical}.muted{color:var(--muted)}.tiny{font-size:12px}.notice{border:1px solid #665536;background:#201b11;color:#e8d5a5;padding:11px 13px;border-radius:11px;font-size:12px;margin:14px 0}.hidden{display:none!important}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.stat{padding:15px;border-radius:14px;background:#111318;border:1px solid #2c2e35}.stat small{color:var(--muted);display:block}.stat strong{font-size:23px;display:block;margin-top:5px}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:26px 0 12px}.section-title h2{font-size:18px;margin:0}.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.service{border:1px solid #4b402a;background:linear-gradient(145deg,#211d15,#14161b);padding:17px;border-radius:15px;min-height:130px}.service .symbol{font-size:23px;color:var(--gold)}.service h3{margin:8px 0 4px}.service p{margin:0;color:var(--muted);font-size:12px}.nav{display:flex;gap:7px;overflow:auto;padding:10px 0 14px;position:sticky;top:0;background:#0b0c10ee;backdrop-filter:blur(14px);z-index:5}.nav button{white-space:nowrap;background:#17191e;border:1px solid #30323a;color:#c9c5bb;padding:9px 12px;border-radius:10px;font-size:12px}.nav button.active{background:#342b1a;border-color:#967a43;color:#f1d89d}.order{padding:13px;border:1px solid #30323a;border-radius:13px;margin:9px 0;background:#111318}.order-head{display:flex;justify-content:space-between;gap:10px}.status{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);border:1px solid #5b4b2d;padding:3px 7px;border-radius:99px;height:max-content}.route{font-weight:700;margin:8px 0}.order small{color:var(--muted)}.row-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.codebox{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0c0e12;border:1px dashed #7b6539;padding:12px;border-radius:12px}.codebox strong{font-size:20px;letter-spacing:.12em;color:var(--gold2)}.channel{display:grid;grid-template-columns:1fr 1fr;gap:9px}.channel a{display:block;text-decoration:none;text-align:center;padding:12px;border-radius:11px;border:1px solid #5d4a2a;background:#211c13;color:#efd9a5;font-size:12px;font-weight:800}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:9px;border-bottom:1px solid #30323a;vertical-align:top}th{color:var(--gold);font-weight:800}.danger{color:var(--red)}.success{color:var(--green)}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#262a30;border:1px solid #555a64;color:white;padding:11px 16px;border-radius:12px;z-index:20;max-width:90vw;box-shadow:0 10px 30px #0009}.footer{color:#6e6c66;font-size:11px;text-align:center;margin:35px 0 10px}.pill{display:inline-block;background:#262116;border:1px solid #514329;color:#e7d19c;border-radius:99px;padding:4px 8px;font-size:10px}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.admin-card{margin:12px 0;padding:14px;border:1px solid #383a42;border-radius:13px;background:#111318}.admin-card h3{margin:0 0 8px;font-size:14px}
+@media(min-width:700px){.shell{padding:28px 24px 70px}.auth-grid{grid-template-columns:1fr 1fr;max-width:none}.hero{padding-top:48px}.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr}.service-grid{grid-template-columns:1fr 1fr}.panel{padding:14px}.shell{padding-left:13px;padding-right:13px}.channel{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<p>Avan administraatori turvalise sisselogimise… <a id="open" href="https://hwknqzomyqfxsgfehyan.supabase.co/functions/v1/priv-driv-site?admin=1">Jätka</a></p>
-<script>
-const target="https://hwknqzomyqfxsgfehyan.supabase.co/functions/v1/priv-driv-site?admin=1"+(location.search?"&"+location.search.slice(1):"")+location.hash;
-document.getElementById("open").href=target;
-location.replace(target);
+<div class="shell">
+  <header class="top">
+    <div class="brand"><div class="mark">P.</div><div><strong>PRIV.DRIV.</strong><small>PRIVAATNE SÕIDUTEENUS</small></div></div>
+    <button id="topAuth" class="btn secondary small" data-action="auth-toggle">Logi sisse</button>
+  </header>
+  <main id="authView">
+    <section class="hero">
+      <div class="eyebrow">Lihtne tellida. Läbimõeldud kogemus.</div>
+      <h1>Sõit ja kuller.<br><span>Üks konto.</span></h1>
+      <p>PRIV.DRIV. ühendab personaalse sõiduteenuse ja Riskikulleri tellimused ühte turvalisse kasutajakontosse.</p>
+      <div class="actions"><button class="btn" data-action="auth-toggle" data-mode="register">Loo konto</button><button class="btn secondary" data-action="auth-toggle" data-mode="login">Logi sisse</button></div>
+      <div class="notice">Esimese administraatorikonto registreerimine toimub omaniku e-postiga. Edasised registreerimised vajavad sõbra soovituskoodi.</div>
+    </section>
+    <section class="auth-grid">
+      <div class="panel">
+        <div class="eyebrow" id="authEyebrow">KASUTAJA SISSEPÄÄS</div>
+        <h2 id="authTitle" style="margin:5px 0 2px">Logi sisse</h2>
+        <p id="authHelp" class="muted tiny">Jätka oma PRIV.DRIV. kontole.</p>
+        <form id="loginForm">
+          <div class="field"><label>E-post</label><input id="loginEmail" type="email" autocomplete="email" required></div>
+          <div class="field"><label>Parool</label><input id="loginPassword" type="password" autocomplete="current-password" required></div>
+          <button class="btn" type="submit" style="width:100%">Logi sisse</button>
+          <button class="btn ghost small" type="button" data-action="forgot-password" style="width:100%;margin-top:9px">Unustasid parooli?</button>
+        </form>
+        <form id="registerForm" class="hidden">
+          <div class="field"><label>Täisnimi</label><input id="regName" maxlength="120" autocomplete="name" required></div>
+          <div class="field"><label>E-post</label><input id="regEmail" type="email" autocomplete="email" required></div>
+          <div class="field"><label>Telefon</label><input id="regPhone" type="tel" autocomplete="tel" placeholder="+372..." required></div>
+          <div class="field"><label>Soovituskood</label><input id="regCode" maxlength="20" placeholder="Näiteks SOHVER-START"><small class="muted">Omaniku esimese konto soovituskood on SOHVER-START. Kõik järgmised kontod vajavad kehtivat sõbra soovituskoodi.</small></div>
+          <div class="field"><label>Parool</label><input id="regPassword" type="password" minlength="8" autocomplete="new-password" required></div>
+          <button class="btn" type="submit" style="width:100%">Registreeru</button>
+        </form>
+        <form id="resetPasswordForm" class="hidden">
+          <div class="field"><label>Uus parool</label><input id="resetPassword" type="password" minlength="8" autocomplete="new-password" required></div>
+          <div class="field"><label>Korda uut parooli</label><input id="resetPasswordConfirm" type="password" minlength="8" autocomplete="new-password" required></div>
+          <button class="btn" type="submit" style="width:100%">Salvesta uus parool</button>
+        </form>
+        <p class="tiny muted" style="margin-bottom:0"><span id="authSwitchText">Uus kasutaja?</span> <a href="#" data-action="auth-toggle" data-mode="register" id="authSwitch" style="color:var(--gold)">Loo konto</a></p>
+      </div>
+      <div class="panel">
+        <div class="eyebrow">KAKS TEENUST</div>
+        <h2 style="margin:5px 0 15px">Üks selge töövoog</h2>
+        <div class="service-grid">
+          <div class="service"><div class="symbol">↗</div><h3>Sõidu Sohver</h3><p>Privaatse sõidu tellimine ja sõiduinfo haldamine.</p></div>
+          <div class="service"><div class="symbol">⌁</div><h3>Riskikuller</h3><p>Saadetise vedu, kulleri määramine ja kohaletoimetamine.</p></div>
+        </div>
+        <div class="section-title"><h2>Sõbrasoovitus</h2><span class="pill">5 tasandit</span></div>
+        <p class="muted tiny">Boonuskrediit arvestatakse ainult tasutud ja lõpetatud teenuselt: 1. tasand 3%, 2. tasand 2%, 3. tasand 1,5%, 4. tasand 1% ja 5. tasand 0,5%. Kokku kuni 8%.</p>
+      </div>
+    </section>
+  </main>
+  <main id="appView" class="hidden">
+    <div class="section-title" style="margin-top:0"><div><div class="eyebrow">TERE TULEMAST</div><h1 id="welcome" style="font-size:26px;margin:3px 0">PRIV.DRIV.</h1></div><button class="btn ghost small" data-action="logout">Logi välja</button></div>
+    <div class="grid" id="stats"></div>
+    <nav class="nav" id="nav">
+      <button class="active" data-tab="home">Ülevaade</button><button data-tab="ride">Sõidu Sohver</button><button data-tab="courier">Riskikuller</button><button data-tab="wallet">Krediidikonto</button><button data-tab="referral">Sõbrasoovitus</button><button data-tab="account">Minu konto</button><button data-tab="admin" id="adminNav" class="hidden">Admin</button>
+    </nav>
+    <section id="page"></section>
+  </main>
+  <div class="footer">PRIV.DRIV. · EUR · Turvaline kasutajakonto · Pilootversioon</div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const SB_URL = "https://hwknqzomyqfxsgfehyan.supabase.co";
+const SB_KEY = "sb_publishable_qabbENLxEwg5tW4-Ovw_Wg__ECkAHA9";
+const supabase = createClient(SB_URL, SB_KEY, {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+const API = SB_URL + "/functions/v1/priv-driv-api";
+const WA_CHAT = "https://wa.me/message/VPEQUTQZXKI6D1";
+const WA_GROUP = "https://chat.whatsapp.com/KATqMgZrYCuJ2VD83q9ViR?s=cl&p=i&iam=2";
+let session=null, user=null, profile=null, wallet=null, rides=[], courierOrders=[], earnings=[], transactions=[], topups=[], isAdmin=false, adminData=null, tab="home", authMode="login";
+const $=id=>document.getElementById(id);
+const money=n=>new Intl.NumberFormat("et-EE",{style:"currency",currency:"EUR"}).format(Number(n||0));
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg){$("toast").textContent=msg;$("toast").classList.remove("hidden");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$("toast").classList.add("hidden"),3600)}
+function showAuth(mode){authMode=mode||authMode;const reg=authMode==="register";$("loginForm").classList.toggle("hidden",reg);$("registerForm").classList.toggle("hidden",!reg);$("resetPasswordForm").classList.add("hidden");$("authTitle").textContent=reg?"Loo konto":"Logi sisse";$("authEyebrow").textContent=reg?"REGISTREERIMINE":"KASUTAJA SISSEPÄÄS";$("authHelp").textContent=reg?"Sisesta oma andmed ja sõbra soovituskood.":"Jätka oma PRIV.DRIV. kontole.";$("authSwitchText").textContent=reg?"Juba kasutaja?":"Uus kasutaja?";$("authSwitch").textContent=reg?"Logi sisse":"Loo konto";$("authSwitch").dataset.mode=reg?"login":"register";$("authSwitch").classList.toggle("hidden",authMode==="recovery");$("topAuth").textContent=reg?"Logi sisse":"Loo konto";$("topAuth").dataset.mode=reg?"login":"register"}
+async function api(path,method="GET",body=null){if(!session?.access_token)throw new Error("Palun logi uuesti sisse.");const res=await fetch(API+path,{method,headers:{"apikey":SB_KEY,"Authorization":"Bearer "+session.access_token,"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});const data=await res.json().catch(()=>({}));if(!res.ok)throw new Error(data.error||"Päring ebaõnnestus ("+res.status+")");return data}
+function statusLabel(s){return ({requested:"Uus tellimus",approved:"Kinnitatud",assigned:"Juht määratud",driver_en_route:"Juht teel",in_progress:"Sõit käib",completed:"Lõpetatud",cancelled:"Tühistatud",rejected:"Tagasi lükatud",accepted:"Vastu võetud",courier_en_route:"Kuller teel",in_delivery:"Kohaletoimetamisel",pending:"Ootel",approved:"Kinnitatud"})[s]||s}
+async function loadData(){
+ const uid=user.id;
+ const [p,w,e,t,tr,rr,cr,ar]=await Promise.all([
+  supabase.from("users").select("id,full_name,email,phone_e164,referral_code,created_at").eq("id",uid).maybeSingle(),
+  supabase.from("wallets").select("balance,currency").eq("user_id",uid).maybeSingle(),
+  supabase.rpc("get_my_referral_earnings"),
+  supabase.from("transactions").select("id,type,amount,currency,status,description,created_at").eq("user_id",uid).order("created_at",{ascending:false}).limit(30),
+  supabase.from("wallet_topup_requests").select("id,amount,method,status,reference,admin_note,created_at").eq("user_id",uid).order("created_at",{ascending:false}).limit(20),
+  api("/rides").catch(()=>({rides:[]})),
+  api("/courier-orders").catch(()=>({courier_orders:[]})),
+  supabase.from("admin_users").select("role").eq("user_id",uid).maybeSingle()
+ ]);
+ profile=p.data;wallet=w.data;earnings=e.data||[];transactions=t.data||[];topups=tr.data||[];rides=rr.rides||[];courierOrders=cr.courier_orders||[];
+ isAdmin=!!ar.data&&["admin","super_admin"].includes(ar.data.role);
+ if(isAdmin) await loadAdminData();
+ renderStats();$("welcome").textContent=(profile?.full_name||user.email||"Kasutaja").split(" ")[0]+", tere!";
+ $("adminNav").classList.toggle("hidden",!isAdmin);
+ const adminRequested=new URLSearchParams(location.search).get("admin")==="1";
+ if(adminRequested&&isAdmin)tab="admin";
+ else if(adminRequested&&!isAdmin){tab="home";toast("Sellel kontol puudub administraatori ligipääs.");}
+ document.querySelectorAll("#nav button").forEach(x=>x.classList.toggle("active",x.dataset.tab===tab));
+ renderPage();
+}
+async function loadAdminData(){
+ const [u,w,r,c,tp]=await Promise.all([
+  supabase.from("users").select("id,full_name,email,phone_e164,referral_code,created_at").order("created_at",{ascending:false}).limit(1000),
+  supabase.from("wallets").select("user_id,balance,currency"),
+  supabase.from("rides").select("id,customer_user_id,driver_user_id,pickup_address,dropoff_address,pickup_at,passenger_count,quoted_price,final_price,status,created_at").order("created_at",{ascending:false}).limit(500),
+  supabase.from("courier_orders").select("id,customer_user_id,courier_user_id,pickup_address,dropoff_address,package_description,loaded_distance_km,rate_per_km,quoted_price,final_price,status,created_at").order("created_at",{ascending:false}).limit(500),
+  supabase.from("wallet_topup_requests").select("id,user_id,amount,method,reference,status,created_at").order("created_at",{ascending:false}).limit(500)
+ ]);
+ const net=await api("/admin/referral-network").catch(e=>({error:e.message}));
+ adminData={users:u.data||[],wallets:w.data||[],rides:r.data||[],courierOrders:c.data||[],topups:tp.data||[],network:net};
+}
+function renderStats(){
+ const bal=wallet?.balance||0,total=earnings.reduce((a,x)=>a+Number(x.bonus_amount||0),0),open=rides.filter(x=>!["completed","cancelled","rejected"].includes(x.status)).length+courierOrders.filter(x=>!["completed","cancelled","rejected"].includes(x.status)).length;
+ $("stats").innerHTML='<div class="stat"><small>Sõidukrediit</small><strong>'+money(bal)+'</strong></div><div class="stat"><small>Soovitusboonus</small><strong>'+money(total)+'</strong></div><div class="stat"><small>Aktiivsed tellimused</small><strong>'+open+'</strong></div><div class="stat"><small>Sinu soovituskood</small><strong style="font-size:17px">'+esc(profile?.referral_code||"—")+'</strong></div>';
+}
+function orderCard(o,type){
+ const from=o.pickup_address||"",to=o.dropoff_address||"",id=o.id;
+ let controls="";
+ if(type==="ride"&&o.driver_user_id===user.id){
+  if(o.status==="approved")controls='<button class="btn small" data-action="ride-accept" data-id="'+id+'">Võta sõit vastu</button>';
+  if(o.status==="assigned")controls+='<button class="btn small" data-action="ride-enroute" data-id="'+id+'">Alusta teekonda</button>';
+  if(["assigned","driver_en_route"].includes(o.status))controls+='<button class="btn ghost small" data-action="meter-start" data-id="'+id+'">Käivita arvesti</button>';
+  if(o.status==="in_progress")controls+='<button class="btn ghost small" data-action="meter-stop" data-id="'+id+'">Lõpeta arvesti</button>';
+ }
+ if(type==="courier"&&o.courier_user_id===user.id){
+  if(o.status==="requested")controls='<button class="btn small" data-action="courier-accept" data-id="'+id+'">Võta tellimus vastu</button>';
+  if(o.status==="accepted")controls='<button class="btn small" data-action="courier-status" data-status="courier_en_route" data-id="'+id+'">Alusta teekonda</button>';
+  if(o.status==="courier_en_route")controls='<button class="btn small" data-action="courier-status" data-status="in_delivery" data-id="'+id+'">Alusta kohaletoimetamist</button>';
+  if(o.status==="in_delivery")controls+='<button class="btn small" data-action="courier-complete" data-id="'+id+'">Lõpeta ja sisesta km</button>';
+ }
+ if(type==="ride"&&o.customer_user_id===user.id&&["requested","assigned","driver_en_route"].includes(o.status))controls+='<button class="btn ghost small" data-action="ride-cancel" data-id="'+id+'">Tühista</button>';
+ return '<article class="order"><div class="order-head"><span class="pill">'+(type==="ride"?"Sõidu Sohver":"Riskikuller")+'</span><span class="status">'+esc(statusLabel(o.status))+'</span></div><div class="route">'+esc(from)+' → '+esc(to)+'</div><small>'+new Date(o.created_at).toLocaleString("et-EE")+' · '+(o.final_price!=null?money(o.final_price):o.quoted_price!=null?money(o.quoted_price):"Hind kinnitamisel")+'</small>'+(o.package_description?'<p class="tiny muted">'+esc(o.package_description)+'</p>':"")+'<div class="row-actions">'+controls+'</div></article>';
+}
+function renderPage(){
+ const p=$("page");
+ if(tab==="home"){
+  const all=[...rides.map(x=>orderCard(x,"ride")),...courierOrders.map(x=>orderCard(x,"courier"))].slice(0,4).join("");
+  p.innerHTML='<div class="section-title"><h2>Sinu teenused</h2><span class="pill">Konto aktiivne</span></div><div class="service-grid"><button class="service" data-tab="ride" style="text-align:left;color:inherit"><div class="symbol">↗</div><h3>Sõidu Sohver</h3><p>Esita privaatse sõidu tellimus.</p></button><button class="service" data-tab="courier" style="text-align:left;color:inherit"><div class="symbol">⌁</div><h3>Riskikuller</h3><p>Telli saadetise transport.</p></button></div><div class="section-title"><h2>Tellimuste kanal</h2><span class="pill">Kasutajale nähtav</span></div><div class="panel"><p class="muted tiny">Tellimuste ja kliendisuhtluse kanalid on avatud pärast registreerimist.</p><div class="channel"><a href="'+WA_CHAT+'" target="_blank" rel="noopener">AVA WHATSAPPI TELLIMUS</a><a href="'+WA_GROUP+'" target="_blank" rel="noopener">LIITU KASUTAJATE GRUPIGA</a></div></div><div class="section-title"><h2>Viimased tellimused</h2><button class="btn ghost small" data-action="refresh">Värskenda</button></div>'+(all||'<div class="panel muted tiny">Tellimusi veel ei ole. Alusta esimesest tellimusest.</div>');
+ } else if(tab==="ride"){
+  p.innerHTML='<div class="section-title"><h2>Uus sõidutellimus</h2><span class="pill">Sõidu Sohver</span></div><form id="rideForm" class="panel"><div class="field"><label>Pealevõtmise aadress</label><input name="pickup" required maxlength="500" placeholder="Aadress, kust sõit algab"></div><div class="field"><label>Sihtkoht</label><input name="dropoff" required maxlength="500" placeholder="Aadress, kuhu sõita"></div><div class="two"><div class="field"><label>Kuupäev ja kellaaeg</label><input name="pickupAt" type="datetime-local"></div><div class="field"><label>Reisijate arv</label><select name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div></div><div class="field"><label>Lisainfo juhile</label><textarea name="notes" maxlength="1000" placeholder="Pagas, erisoovid jms"></textarea></div><button class="btn" type="submit">Saada sõidutellimus</button></form><div class="section-title"><h2>Sõidutellimuste ajalugu</h2><button class="btn ghost small" data-action="refresh">Värskenda</button></div>'+(rides.map(x=>orderCard(x,"ride")).join("")||'<div class="panel muted tiny">Sõidutellimusi veel ei ole.</div>');
+ } else if(tab==="courier"){
+  p.innerHTML='<div class="section-title"><h2>Uus kulleritellimus</h2><span class="pill">Riskikuller</span></div><form id="courierForm" class="panel"><div class="field"><label>Pealevõtmise aadress</label><input name="pickup" required maxlength="500"></div><div class="field"><label>Kohaletoimetamise aadress</label><input name="dropoff" required maxlength="500"></div><div class="field"><label>Saadetise kirjeldus</label><textarea name="description" maxlength="1000" placeholder="Mida tuleb transportida?"></textarea></div><div class="two"><div class="field"><label>Soovitud aeg</label><input name="requestedAt" type="datetime-local"></div><div class="field"><label>Hind €/km</label><select name="rate"><option value="1">1,00 €</option><option value="1.25">1,25 €</option><option value="1.5">1,50 €</option><option value="1.75">1,75 €</option><option value="2">2,00 €</option></select></div></div><button class="btn" type="submit">Saada kulleritellimus</button></form><div class="section-title"><h2>Kulleritellimuste ajalugu</h2><button class="btn ghost small" data-action="refresh">Värskenda</button></div>'+(courierOrders.map(x=>orderCard(x,"courier")).join("")||'<div class="panel muted tiny">Kulleritellimusi veel ei ole.</div>');
+ } else if(tab==="wallet"){
+  p.innerHTML='<div class="section-title"><h2>Krediidikonto</h2><span class="pill">EUR</span></div><div class="panel"><div class="eyebrow">KASUTATAV KREDIIT</div><div style="font-size:34px;font-weight:850;margin:5px 0 14px">'+money(wallet?.balance||0)+'</div><p class="muted tiny">Krediidi lisamine toimub esialgu sularaha või pangaülekande taotluse kaudu. Saldo muutub alles pärast administraatori kinnitust.</p></div><div class="section-title"><h2>Taotle krediidi lisamist</h2></div><form id="topupForm" class="panel"><div class="field"><label>Summa (€)</label><input name="amount" type="number" min="0.01" max="10000" step="0.01" required></div><div class="field"><label>Meetod</label><select name="method"><option value="cash">Sularaha</option><option value="bank_transfer">Pangaülekanne</option></select></div><div class="field"><label>Makse viide / selgitus</label><input name="reference" maxlength="200" placeholder="Soovi korral"></div><button class="btn" type="submit">Saada taotlus</button></form><div class="section-title"><h2>Minu taotlused</h2></div>'+(topups.map(x=>'<article class="order"><div class="order-head"><strong>'+money(x.amount)+'</strong><span class="status">'+esc(statusLabel(x.status))+'</span></div><small>'+esc(x.method==="cash"?"Sularaha":"Pangaülekanne")+' · '+new Date(x.created_at).toLocaleString("et-EE")+'</small></article>').join("")||'<div class="panel muted tiny">Taotlusi veel ei ole.</div>')+'<div class="section-title"><h2>Tehingute ajalugu</h2></div><div class="panel table-wrap"><table><thead><tr><th>Tehing</th><th>Summa</th><th>Kuupäev</th></tr></thead><tbody>'+(transactions.map(x=>'<tr><td>'+esc(x.description||x.type)+'</td><td>'+money(x.amount)+'</td><td>'+new Date(x.created_at).toLocaleDateString("et-EE")+'</td></tr>').join("")||'<tr><td colspan="3" class="muted">Tehinguid veel ei ole.</td></tr>')+'</tbody></table></div>';
+ } else if(tab==="referral"){
+  const total=earnings.reduce((a,x)=>a+Number(x.bonus_amount||0),0);
+  p.innerHTML='<div class="section-title"><h2>Sõbrasoovitus</h2><span class="pill">3% · 2% · 1,5% · 1% · 0,5%</span></div><div class="panel"><div class="eyebrow">SINU SOOVITUSKOOD</div><div class="codebox"><strong>'+esc(profile?.referral_code||"—")+'</strong><div class="row-actions"><button class="btn small" data-action="copy-code">Kopeeri kood</button><button class="btn ghost small" data-action="copy-invite-link">Kopeeri kutselink</button></div></div><p class="muted tiny">Jaga koodi sõbraga. Sõber sisestab selle registreerimisel. Pärast teenuse tasumist ja lõpetamist arvestatakse boonuskrediit tasandite kaupa: 3%, 2%, 1,5%, 1% ja 0,5%. Kokku kuni 8%. Puuduvaid tasandeid edasi ei jaotata.</p><div class="grid"><div class="stat"><small>Sinu teenitud boonus</small><strong>'+money(total)+'</strong></div><div class="stat"><small>Tasandeid</small><strong>1–5</strong></div></div></div><div class="section-title"><h2>Minu teenitud boonused</h2></div><div class="panel table-wrap"><table><thead><tr><th>Kuupäev</th><th>Boonus</th><th>Staatus</th></tr></thead><tbody>'+(earnings.map(x=>'<tr><td>'+new Date(x.created_at).toLocaleDateString("et-EE")+'</td><td>'+money(x.bonus_amount)+'</td><td>'+esc(statusLabel(x.status))+'</td></tr>').join("")||'<tr><td colspan="3" class="muted">Boonuseid pole veel laekunud.</td></tr>')+'</tbody></table></div>';
+ } else if(tab==="account"){
+  p.innerHTML='<div class="section-title"><h2>Minu konto</h2><span class="pill">Turvaline konto</span></div><div class="panel"><div class="eyebrow">PAROOLI MUUTMINE</div><p class="muted tiny">Muuda oma PRIV.DRIV. konto parooli. Sama võimalus on kliendi- ja administraatorikontol.</p><form id="changePasswordForm"><div class="field"><label>Uus parool</label><input id="changePassword" type="password" minlength="8" autocomplete="new-password" required></div><div class="field"><label>Korda uut parooli</label><input id="changePasswordConfirm" type="password" minlength="8" autocomplete="new-password" required></div><button class="btn" type="submit">Muuda parool</button></form></div>';
+ } else if(tab==="admin"&&isAdmin){
+  renderAdmin(p);
+ } else {tab="home";renderPage()}
+}
+function renderAdmin(p){
+ const d=adminData||{users:[],wallets:[],rides:[],courierOrders:[],topups:[],network:{}};
+ const pending=d.topups.filter(x=>x.status==="pending");
+ const openR=d.rides.filter(x=>["requested","approved"].includes(x.status));
+ const openC=d.courierOrders.filter(x=>["requested","rejected"].includes(x.status));
+ const userOpts=d.users.map(u=>'<option value="'+u.id+'">'+esc(u.full_name||u.email||u.id.slice(0,8))+'</option>').join("");
+ const topupHtml=pending.map(x=>'<article class="admin-card"><div class="order-head"><strong>'+money(x.amount)+'</strong><span class="status">Ootel</span></div><p class="tiny muted">'+esc(d.users.find(u=>u.id===x.user_id)?.email||x.user_id)+' · '+esc(x.method)+' · '+new Date(x.created_at).toLocaleString("et-EE")+'</p><div class="row-actions"><button class="btn small" data-action="topup-approve" data-id="'+x.id+'">Kinnita</button><button class="btn ghost small" data-action="topup-reject" data-id="'+x.id+'">Keeldu</button></div></article>').join("")||'<p class="muted tiny">Ootel taotlusi ei ole.</p>';
+ const rideHtml=openR.map(x=>'<article class="admin-card"><h3>'+esc(x.pickup_address)+' → '+esc(x.dropoff_address)+'</h3><p class="tiny muted">'+esc(d.users.find(u=>u.id===x.customer_user_id)?.email||x.customer_user_id)+' · '+esc(statusLabel(x.status))+'</p><div class="field"><label>Määra juht</label><select id="driver-'+x.id+'"><option value="">Vali kasutaja</option>'+userOpts+'</select></div><div class="row-actions"><button class="btn small" data-action="assign-ride" data-id="'+x.id+'">Määra juht</button><button class="btn ghost small" data-action="reject-ride" data-id="'+x.id+'">Lükka tagasi</button></div></article>').join("")||'<p class="muted tiny">Avatud sõidutellimusi ei ole.</p>';
+ const courierHtml=openC.map(x=>'<article class="admin-card"><h3>'+esc(x.pickup_address)+' → '+esc(x.dropoff_address)+'</h3><p class="tiny muted">'+esc(d.users.find(u=>u.id===x.customer_user_id)?.email||x.customer_user_id)+' · '+esc(statusLabel(x.status))+'</p><div class="field"><label>Määra kuller</label><select id="courier-'+x.id+'"><option value="">Vali kasutaja</option>'+userOpts+'</select></div><div class="row-actions"><button class="btn small" data-action="assign-courier" data-id="'+x.id+'">Määra kuller</button><button class="btn ghost small" data-action="reject-courier" data-id="'+x.id+'">Lükka tagasi</button></div></article>').join("")||'<p class="muted tiny">Avatud kulleritellimusi ei ole.</p>';
+ const ledger=d.network?.bonus_ledger||[];
+ p.innerHTML='<div class="section-title"><h2>Administraatori juhtpaneel</h2><span class="pill">Superadmin / admin</span></div><div class="grid"><div class="stat"><small>Kasutajaid</small><strong>'+d.users.length+'</strong></div><div class="stat"><small>Sõidutellimusi</small><strong>'+d.rides.length+'</strong></div><div class="stat"><small>Kulleritellimusi</small><strong>'+d.courierOrders.length+'</strong></div><div class="stat"><small>Ootel krediiditaotlusi</small><strong>'+pending.length+'</strong></div></div><div class="section-title"><h2>Krediidi lisamise kinnitused</h2></div><div class="panel">'+topupHtml+'</div><div class="section-title"><h2>Sõidutellimused</h2></div><div class="panel">'+rideHtml+'</div><div class="section-title"><h2>Riskikulleri tellimused</h2></div><div class="panel">'+courierHtml+'</div><div class="section-title"><h2>Kasutajad ja saldod</h2><button class="btn ghost small" data-action="refresh">Värskenda</button></div><div class="panel table-wrap"><table><thead><tr><th>Kasutaja</th><th>Soovituskood</th><th>Saldo</th></tr></thead><tbody>'+d.users.map(u=>'<tr><td>'+esc(u.full_name||u.email||"Kasutaja")+'<br><small class="muted">'+esc(u.email||"")+'</small></td><td>'+esc(u.referral_code||"—")+'</td><td>'+money(d.wallets.find(w=>w.user_id===u.id)?.balance||0)+'</td></tr>').join("")+'</tbody></table></div><div class="section-title"><h2>Kogu soovitusvõrgustiku boonusregister</h2></div><div class="panel table-wrap"><p class="muted tiny">Võrgustiku täielikud andmed on nähtavad ainult administraatorile.</p><table><thead><tr><th>Saaja</th><th>Tasand</th><th>Teenuse summa</th><th>Boonus</th></tr></thead><tbody>'+ledger.slice(0,100).map(x=>'<tr><td>'+esc(d.users.find(u=>u.id===x.beneficiary_user_id)?.email||x.beneficiary_user_id.slice(0,8))+'</td><td>'+x.referral_level+'</td><td>'+money(x.base_amount)+'</td><td>'+money(x.bonus_amount)+'</td></tr>').join("")||'<tr><td colspan="4" class="muted">Boonuskandeid pole veel.</td></tr>'+'</tbody></table></div>';
+}
+async function enterApp(s){session=s;user=s.user;$("authView").classList.add("hidden");$("appView").classList.remove("hidden");$("topAuth").classList.add("hidden");try{await loadData()}catch(e){toast(e.message)}}
+async function leaveApp(){await supabase.auth.signOut();session=null;user=null;$("appView").classList.add("hidden");$("authView").classList.remove("hidden");$("topAuth").classList.remove("hidden");showAuth("login")}
+document.addEventListener("click",async ev=>{
+ const b=ev.target.closest("[data-action],[data-tab]");if(!b)return;
+ if(b.dataset.tab){tab=b.dataset.tab;document.querySelectorAll(".nav button").forEach(x=>x.classList.toggle("active",x.dataset.tab===tab));renderPage();return}
+ const a=b.dataset.action,id=b.dataset.id;
+ try{
+  if(a==="auth-toggle"){showAuth(b.dataset.mode|| (authMode==="login"?"register":"login"))}
+  if(a==="logout")await leaveApp();
+  if(a==="forgot-password"){
+   const email=$("loginEmail").value.trim();
+   if(!email)throw new Error("Sisesta esmalt oma e-posti aadress.");
+   const {error}=await supabase.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});
+   if(error)throw error;
+   toast("Parooli taastamise link saadeti sinu e-postile.");
+  }
+  if(a==="refresh"){await loadData();toast("Andmed värskendatud.")}
+  if(a==="copy-code"){await navigator.clipboard.writeText(profile?.referral_code||"");toast("Soovituskood kopeeritud.")}
+  if(a==="copy-invite-link"){const link=location.origin+location.pathname+"?ref="+encodeURIComponent(profile?.referral_code||"");await navigator.clipboard.writeText(link);toast("Kutselink kopeeritud.")}
+  if(a==="topup-approve"||a==="topup-reject"){const {error}=await supabase.rpc("admin_process_wallet_topup",{p_request_id:id,p_approve:a==="topup-approve",p_admin_note:""});if(error)throw error;await loadData();toast(a==="topup-approve"?"Krediidi lisamine kinnitatud.":"Taotlus tagasi lükatud.")}
+  if(a==="assign-ride"){const driver=$("driver-"+id).value;if(!driver)throw new Error("Vali juht.");const {error}=await supabase.rpc("admin_assign_ride_driver",{p_ride_id:id,p_driver_user_id:driver});if(error)throw error;await loadData();toast("Juht määratud.")}
+  if(a==="assign-courier"){const courier=$("courier-"+id).value;if(!courier)throw new Error("Vali kuller.");const {error}=await supabase.rpc("admin_assign_courier_order",{p_order_id:id,p_courier_user_id:courier});if(error)throw error;await loadData();toast("Kuller määratud.")}
+  if(a==="reject-ride"){const {error}=await supabase.from("rides").update({status:"rejected"}).eq("id",id);if(error)throw error;await loadData();toast("Sõidutellimus tagasi lükatud.")}
+  if(a==="reject-courier"){const {error}=await supabase.from("courier_orders").update({status:"rejected"}).eq("id",id);if(error)throw error;await loadData();toast("Kulleritellimus tagasi lükatud.")}
+  if(a==="ride-accept"){await api("/rides/"+id+"/accept","POST",{});await loadData();toast("Sõit vastu võetud.")}
+  if(a==="ride-enroute"){await api("/rides/"+id+"/en-route","POST",{});await loadData();toast("Sõidu teekond märgitud.")}
+  if(a==="meter-start"){await api("/rides/"+id+"/meter/start","POST",{});await loadData();toast("Sõiduarvesti käivitatud.")}
+  if(a==="meter-stop"){const km=prompt("Sisesta läbitud kilomeetrid:");if(km===null)return;await api("/rides/"+id+"/meter/stop","POST",{distance_km:Number(km)});await loadData();toast("Sõit lõpetatud ja summa arvutatud.")}
+  if(a==="ride-cancel"){if(!confirm("Kas soovid sõidu tühistada?"))return;await api("/rides/"+id+"/cancel","POST",{});await loadData();toast("Sõit tühistatud.")}
+  if(a==="courier-accept"){await api("/courier-orders/"+id+"/accept","POST",{});await loadData();toast("Kulleritellimus vastu võetud.")}
+  if(a==="courier-status"){await api("/courier-orders/"+id+"/status","POST",{status:b.dataset.status});await loadData();toast("Tellimuse staatus uuendatud.")}
+  if(a==="courier-complete"){const km=prompt("Sisesta laaditud vahemaa kilomeetrites:");if(km===null)return;await api("/courier-orders/"+id+"/status","POST",{status:"completed",loaded_distance_km:Number(km)});await loadData();toast("Kulleritellimus lõpetatud.")}
+ }catch(e){toast(e.message||"Toiming ebaõnnestus.")}
+});
+document.addEventListener("submit",async ev=>{
+ const f=ev.target;if(!["loginForm","registerForm","resetPasswordForm","changePasswordForm","rideForm","courierForm","topupForm"].includes(f.id))return;ev.preventDefault();
+ try{
+  if(f.id==="resetPasswordForm"){
+   const password=$("resetPassword").value,confirmPassword=$("resetPasswordConfirm").value;
+   if(password.length<8)throw new Error("Parool peab olema vähemalt 8 märki.");
+   if(password!==confirmPassword)throw new Error("Paroolid ei kattu.");
+   const {error}=await supabase.auth.updateUser({password});if(error)throw error;
+   await supabase.auth.signOut();session=null;user=null;recoveryPending=false;showAuth("login");
+   toast("Parool muudetud. Nüüd saad uue parooliga sisse logida.");
+  }
+  if(f.id==="changePasswordForm"){
+   const password=$("changePassword").value,confirmPassword=$("changePasswordConfirm").value;
+   if(password.length<8)throw new Error("Parool peab olema vähemalt 8 märki.");
+   if(password!==confirmPassword)throw new Error("Paroolid ei kattu.");
+   const {error}=await supabase.auth.updateUser({password});if(error)throw error;
+   f.reset();toast("Sinu parool on uuendatud.");
+  }
+  if(f.id==="loginForm"){const {data,error}=await supabase.auth.signInWithPassword({email:$("loginEmail").value.trim(),password:$("loginPassword").value});if(error)throw error;if(data.session)await enterApp(data.session)}
+  if(f.id==="registerForm"){
+   const email=$("regEmail").value.trim().toLowerCase(),code=$("regCode").value.trim().toUpperCase();
+   if(email!=="raitlaud@gmail.com"&&!code)throw new Error("Sisesta sõbra soovituskood.");
+   const {data,error}=await supabase.auth.signUp({email,password:$("regPassword").value,options:{data:{full_name:$("regName").value.trim(),phone:$("regPhone").value.trim(),referral_code:code||null}}});
+   if(error)throw error;
+   if(data.session)await enterApp(data.session);else toast("Registreerimine vastu võetud. Kinnita konto e-postile saadetud lingi kaudu, seejärel logi sisse.");
+  }
+  if(f.id==="rideForm"){
+   const d=new FormData(f),at=d.get("pickupAt");await api("/rides","POST",{pickup_address:d.get("pickup"),dropoff_address:d.get("dropoff"),pickup_at:at?new Date(at).toISOString():null,passenger_count:Number(d.get("passengers")),notes:d.get("notes")});f.reset();await loadData();toast("Sõidutellimus saadetud.");tab="ride";renderPage();
+  }
+  if(f.id==="courierForm"){
+   const d=new FormData(f),at=d.get("requestedAt");await api("/courier-orders","POST",{pickup_address:d.get("pickup"),dropoff_address:d.get("dropoff"),package_description:d.get("description"),requested_at:at?new Date(at).toISOString():null,rate_per_km:Number(d.get("rate"))});f.reset();await loadData();toast("Kulleritellimus saadetud.");tab="courier";renderPage();
+  }
+  if(f.id==="topupForm"){
+   const d=new FormData(f);const {error}=await supabase.rpc("request_wallet_topup",{p_amount:Number(d.get("amount")),p_method:d.get("method"),p_reference:d.get("reference")||null});if(error)throw error;f.reset();await loadData();toast("Krediiditaotlus saadetud administraatorile.");
+  }
+ }catch(e){toast(e.message||"Toiming ebaõnnestus.")}
+});
+let recoveryPending=false;
+supabase.auth.onAuthStateChange((_event,s)=>{
+ if(_event==="PASSWORD_RECOVERY"){
+  recoveryPending=true;session=s;user=s?.user||null;
+  $("authView").classList.remove("hidden");$("appView").classList.add("hidden");$("topAuth").classList.add("hidden");
+  $("loginForm").classList.add("hidden");$("registerForm").classList.add("hidden");$("resetPasswordForm").classList.remove("hidden");
+  $("authTitle").textContent="Määra uus parool";$("authEyebrow").textContent="PAROOLI TAASTAMINE";$("authHelp").textContent="Sisesta uus parool ja kinnita see.";
+  return;
+ }
+ if(s?.user){session=s;user=s.user;$("authView").classList.add("hidden");$("appView").classList.remove("hidden");$("topAuth").classList.add("hidden");loadData().catch(e=>toast(e.message))}
+ else if(!session){$("appView").classList.add("hidden");$("authView").classList.remove("hidden");$("topAuth").classList.remove("hidden")}
+});
+const {data:{session:initial}}=await supabase.auth.getSession();const inviteCode=new URLSearchParams(location.search).get("ref");
+if(initial&&!recoveryPending)await enterApp(initial);
+else if(!recoveryPending&&inviteCode){$("regCode").value=inviteCode.toUpperCase();showAuth("register")}
+else if(!recoveryPending)showAuth("login");
 </script>
 </body>
 </html>
